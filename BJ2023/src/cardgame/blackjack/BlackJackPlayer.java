@@ -10,6 +10,7 @@ import cardgame.blackjack.gui.ChoiceDialog;
  * @author Shinji Saito
  * @author Shiro Takata
  * @author 金峻志
+ * 
  */
 public abstract class BlackJackPlayer extends Player {
 
