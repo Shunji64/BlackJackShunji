@@ -10,7 +10,7 @@ import cardgame.blackjack.BlackJackRule;
  * 気分屋な戦略
  * 
  * @author Shinji Saito
- * @version 1., 2007/10/21
+ * @author 金峻志
  */
 public class RandomStrategy implements Strategy {
 

@@ -8,10 +8,10 @@ import java.util.List;
 
 import javax.imageio.ImageIO;
 
-import kwing.Graphics;
 import cardgame.Config;
 import cardgame.chip.Chip;
 import cardgame.chip.ChipsPack;
+import kwing.Graphics;
 
 /**
  * チップの山
@@ -20,11 +20,6 @@ import cardgame.chip.ChipsPack;
  * @author Jun Takata
  * @author Takuma Torii
  * 
- * @version 2.0, 2007/12/05
- * @version 2.1, 2012/12/03 Takuma Torii Use ImageIO instead of
- *          java.awt.Toolkit.getImage().
- * @version 2.1, 2012/12/03 Takuma Torii Append `/` to access to JAR-internal
- *          files.
  */
 
 public class UIChipsPack extends ChipsPack {

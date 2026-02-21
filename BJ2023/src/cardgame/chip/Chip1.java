@@ -6,7 +6,6 @@ package cardgame.chip;
  * @author Yuuki Miyake
  * @author Jun Takata
  * 
- * @version 2.0, 2007/12/05
  */
 public final class Chip1 extends Chip {
 

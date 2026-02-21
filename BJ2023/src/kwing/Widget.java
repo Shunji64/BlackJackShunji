@@ -5,7 +5,6 @@ package kwing;
  * 
  * @author Hiroki Tanaka
  * 
- * @version 2.0, 2007/12/05
  */
 public abstract class Widget {
 

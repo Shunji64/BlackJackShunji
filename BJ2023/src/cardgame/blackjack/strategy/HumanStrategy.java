@@ -5,9 +5,7 @@ import cardgame.Player;
 /**
  * 人間の戦略(初期値を設定するのみ)
  * 
- * @author Shinji Saito
- * 
- * @version 2.0, 2007/12/05
+ * @author 金峻志
  */
 
 public class HumanStrategy implements Strategy {

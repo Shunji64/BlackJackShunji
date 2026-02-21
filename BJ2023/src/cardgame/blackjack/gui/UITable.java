@@ -9,8 +9,6 @@ import java.util.List;
 
 import javax.imageio.ImageIO;
 
-import kwing.Frame;
-import kwing.Graphics;
 import cardgame.Banner;
 import cardgame.Card;
 import cardgame.Config;
@@ -21,6 +19,8 @@ import cardgame.blackjack.gui.factory.AWWidgetFactory;
 import cardgame.blackjack.gui.factory.SWWidgetFactory;
 import cardgame.blackjack.gui.factory.WidgetFactory;
 import cardgame.chip.ChipsPack;
+import kwing.Frame;
+import kwing.Graphics;
 
 /**
  * テーブル
@@ -28,11 +28,6 @@ import cardgame.chip.ChipsPack;
  * @author Yuuki Miyake
  * @author Takuma Torii
  * 
- * @version 2.0, 2007/12/05
- * @version 2.1, 2012/12/03 Takuma Torii Use ImageIO instead of
- *          java.awt.Toolkit.getImage().
- * @version 2.1, 2012/12/03 Takuma Torii Append `/` to access to JAR-internal
- *          files.
  */
 public class UITable extends Table {
 

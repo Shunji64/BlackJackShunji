@@ -7,20 +7,15 @@ import java.io.IOException;
 
 import javax.imageio.ImageIO;
 
-import kwing.Graphics;
 import cardgame.Banner;
+import kwing.Graphics;
 
 /**
  * 各プレイヤーの勝敗を表示する
  * 
  * @author Yuuki Miyake
  * @author Takuma Torii
- * 
- * @version 2.0, 2007/12/05
- * @version 2.1, 2012/12/03 Takuma Torii Use ImageIO instead of
- *          java.awt.Toolkit.getImage().
- * @version 2.1, 2012/12/03 Takuma Torii Append `/` to access to JAR-internal
- *          files.
+ * @author 金峻志
  */
 public class UIBanner extends Banner {
 

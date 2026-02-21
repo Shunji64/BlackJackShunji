@@ -7,6 +7,10 @@ import java.awt.event.ItemListener;
 import java.util.ArrayList;
 import java.util.List;
 
+import cardgame.Config;
+import cardgame.Dealer;
+import cardgame.Player;
+import cardgame.blackjack.gui.factory.WidgetFactory;
 import kwing.BorderLayout;
 import kwing.Button;
 import kwing.Dialog;
@@ -17,18 +21,12 @@ import kwing.Panel;
 import kwing.RadioBtn;
 import kwing.TextField;
 import kwing.Timer;
-import cardgame.Config;
-import cardgame.Dealer;
-import cardgame.Player;
-import cardgame.blackjack.gui.factory.WidgetFactory;
 
 /**
  * ベットダイアログ
  * 
  * @author Shiro Takata
- * 
- * @version 3.0, 2015/12/02
- * @version 3.1, 2018/12/06
+ * @author 金峻志
  */
 public abstract class BlackJackDialog implements ActionListener, ItemListener {
 		

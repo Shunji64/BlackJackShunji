@@ -1,21 +1,18 @@
 package cardgame.blackjack.gui;
 
-import kwing.BorderLayout;
-import kwing.RadioBtn;
 import cardgame.Config;
 import cardgame.Player;
 import cardgame.blackjack.gui.factory.WidgetFactory;
 import cardgame.blackjack.strategy.Strategy;
+import kwing.BorderLayout;
+import kwing.RadioBtn;
 
 /**
  * ゲーム参加時のプレイヤー情報を入力するダイアログ
  * 
  * @author Tsuyoshi Iwasaki
  * @author Shiro Takata
- * 
- * @version 2.1, 2013/12/12
- * @version 3.0, 2015/12/02
- * @version 3.1, 2018/12/06
+ * @author 金峻志
  */
 public class JoinDialog extends BlackJackDialog {
 

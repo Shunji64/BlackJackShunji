@@ -9,9 +9,6 @@ import java.util.Properties;
  * 
  * @author Torii Takuma
  * 
- * @version 2.0, 2007/12/05
- * @version 2.1, 2012/12/03 Takuma Torii Append `/` to access to JAR-internal
- *          files.
  */
 public class Config {
 

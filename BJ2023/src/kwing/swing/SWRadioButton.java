@@ -13,7 +13,6 @@ import kwing.RadioBtn;
  * @author Hiroki Tanaka
  * @author Shinji Saito
  * 
- * @version 12.0, 2007/12/05
  */
 public class SWRadioButton extends RadioBtn {
 

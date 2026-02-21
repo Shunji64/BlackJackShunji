@@ -7,9 +7,9 @@ import java.io.IOException;
 
 import javax.imageio.ImageIO;
 
-import kwing.Graphics;
 import cardgame.Card;
 import cardgame.Hand;
+import kwing.Graphics;
 
 /**
  * 手札を表示する
@@ -17,11 +17,6 @@ import cardgame.Hand;
  * @author Yuuki Miyake
  * @author Takuma Torii
  * 
- * @version 2.0, 2007/12/05
- * @version 2.1, 2012/12/03 Takuma Torii Use ImageIO instead of
- *          java.awt.Toolkit.getImage().
- * @version 2.1, 2012/12/03 Takuma Torii Append `/` to access to JAR-internal
- *          files.
  */
 public class UIHand extends Hand {
 

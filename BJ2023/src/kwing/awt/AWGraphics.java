@@ -15,7 +15,6 @@ import java.awt.image.BufferedImage;
  * 
  * @author Yuuki Miyake
  * 
- * @version 2.0 2007/12/05
  */
 public class AWGraphics extends kwing.Graphics {
 

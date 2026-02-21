@@ -20,10 +20,7 @@ import cardgame.blackjack.strategy.Strategy;
 /**
  * 　戦略拡張用のブラックジャックプレイヤー
  * 
- * @author Shiro Takata
- * 
- *         Version 3.0, 2015/11/28
- *         Version 3.1, 2018/12/06
+ * @author 金峻志
  */
 public class ExtendedBlackJackPlayer extends BlackJackPlayer {
 

@@ -12,9 +12,7 @@ import cardgame.observer.CardDeckSubject;
  * @author Hiroki Tanaka
  * @author Shinji Saito
  * @author Shiro Takata
- * 
- * @version 2.0, 2007/12/05
- * @version 3.0, 2015/11/28
+ * @author 金峻志
  * 
  */
 public abstract class Dealer implements CardDeckSubject {

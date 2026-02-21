@@ -8,7 +8,6 @@ import cardgame.blackjack.gui.UITable;
  * @author Yuuki Miyake
  * @author Takuma Torii
  * 
- * @version 2.0, 2007/09/27
  */
 public class Card {
 

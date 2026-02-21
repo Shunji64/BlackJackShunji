@@ -19,9 +19,7 @@ import cardgame.blackjack.gui.factory.WidgetFactory;
  * @author Hiroki Tanaka
  * @author Shinji Saito
  * @author Shiro Takata
- *
- * @version 3.0, 2015/11/28
- * @version 3.1, 2018/12/06
+ * @author 金峻志
  */
 public class BlackJackDealer extends Dealer {
 

@@ -9,9 +9,6 @@ import cardgame.blackjack.gui.factory.WidgetFactory;
  * @author Hiroki Tanaka
  * @author Shiro Takata
  * 
- * @version 2.0, 2007/12/05
- * @version 3.0, 2015/12/02
- * @version 3.2, 2019/12/06
  */
 public class BetDialog extends BlackJackDialog{
 

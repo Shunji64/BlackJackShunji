@@ -10,7 +10,6 @@ import java.awt.event.WindowEvent;
  * 
  * @author Yuuki Miyake
  * 
- * @version 2.0, 2007/12/05
  */
 public class AWFrame extends kwing.Frame {
 

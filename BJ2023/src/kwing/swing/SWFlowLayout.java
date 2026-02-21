@@ -9,7 +9,6 @@ import kwing.FlowLayout;
  * @author Hiroki Tanaka
  * @author Shinji Saito
  * 
- * @version 2.0, 2007/12/05
  */
 public class SWFlowLayout extends FlowLayout {
 	private java.awt.FlowLayout layout;

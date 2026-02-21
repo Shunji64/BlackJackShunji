@@ -7,9 +7,7 @@ import cardgame.Player;
  * 
  * @author Takuma Torii
  * @author Shiro Takata
- * 
- * @version 2.0, 2007/12/05
- * @version 3.0, 2015/12/01
+ * @author 金峻志
  */
 public interface Strategy {
 

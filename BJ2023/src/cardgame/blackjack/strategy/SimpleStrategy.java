@@ -9,7 +9,7 @@ import cardgame.blackjack.BlackJackRule;
  * 
  * @author Shinji Saito
  * 
- * @version 2.0, 2007/12/05
+ * @author 金峻志
  */
 public class SimpleStrategy implements Strategy {
 

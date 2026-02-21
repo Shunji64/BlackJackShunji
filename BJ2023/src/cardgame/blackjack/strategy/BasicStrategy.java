@@ -9,7 +9,8 @@ import cardgame.blackjack.BlackJackRule;
 /**
  * 基本的な戦略(参考：http://en.wikipedia.org/wiki/Blackjack)
  * 
- * @author Shinji Saito Version 1., 2007/11/06
+ * @author Shinji Saito 
+ * @author 金峻志
  */
 public class BasicStrategy implements Strategy {
 

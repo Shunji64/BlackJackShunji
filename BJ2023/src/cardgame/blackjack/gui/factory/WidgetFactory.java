@@ -19,8 +19,6 @@ import kwing.Timer;
  * Kwing Abstract Factory
  * 
  * @author Shiro TAKATA
- * 
- * @version 3.0, 2012/02/15
  */
 public interface WidgetFactory {
 

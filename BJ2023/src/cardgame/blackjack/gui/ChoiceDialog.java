@@ -10,10 +10,7 @@ import cardgame.blackjack.gui.factory.WidgetFactory;
  * 
  * @author Shinji Saito
  * @author Shiro Takata
- * 
- * @version 2.0, 2007/12/05
- * @version 3.0, 2015/12/02
- * @version 3.2, 2019/12/06
+ * @author 金峻志
  */
 public class ChoiceDialog extends BlackJackDialog {
 

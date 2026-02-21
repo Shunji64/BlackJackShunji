@@ -12,8 +12,7 @@ import cardgame.observer.HandSubject;
  * 
  * @author Yuuki Miyake
  * @author Tsuyoshi Iwasaki
- * 
- * @version 2.0, 2007/12/05
+ * @author 金峻志
  */
 public abstract class Table implements HandSubject {
 

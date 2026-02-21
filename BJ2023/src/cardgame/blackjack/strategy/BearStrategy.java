@@ -8,7 +8,7 @@ import cardgame.blackjack.BlackJackRule;
  * 弱気な戦略
  * 
  * @author Shinji Saito
- * @version 2.0, 2007/12/05
+* @author 金峻志
  */
 public class BearStrategy implements Strategy {
 	private HandleStrategy handleStrategy;

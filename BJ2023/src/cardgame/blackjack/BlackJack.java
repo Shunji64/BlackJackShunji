@@ -10,6 +10,7 @@ import cardgame.blackjack.gui.UITable;
 /**
  * ブラックジャック
  * 
+ * @author 金峻志
  * @author 池田美保
  * @author 岩崎章彦
  * @author 榎本悠希
@@ -17,7 +18,6 @@ import cardgame.blackjack.gui.UITable;
  * @author 川西 貢
  * @author Hiroki Tanaka
  * @author Shiro TAKATA
- * @version 3.0 2015/12/02
  */
 public class BlackJack extends CardGame {
 

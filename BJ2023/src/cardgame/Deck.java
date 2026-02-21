@@ -10,7 +10,6 @@ import java.util.Random;
  * @author Yuuki Miyake
  * @author Takuma Torii
  * 
- * @version 2.0, 2007/12/05
  */
 public class Deck {
 

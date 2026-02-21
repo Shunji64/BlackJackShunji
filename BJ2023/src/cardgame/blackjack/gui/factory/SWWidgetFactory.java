@@ -2,8 +2,30 @@ package cardgame.blackjack.gui.factory;
 
 import java.awt.event.ActionListener;
 
-import kwing.*;
-import kwing.swing.*;
+import kwing.BorderLayout;
+import kwing.Button;
+import kwing.Dialog;
+import kwing.FlowLayout;
+import kwing.Frame;
+import kwing.Graphics;
+import kwing.GridLayout;
+import kwing.Label;
+import kwing.Panel;
+import kwing.RadioBtn;
+import kwing.TextField;
+import kwing.Timer;
+import kwing.swing.SWBorderLayout;
+import kwing.swing.SWButton;
+import kwing.swing.SWDialog;
+import kwing.swing.SWFlowLayout;
+import kwing.swing.SWFrame;
+import kwing.swing.SWGraphics;
+import kwing.swing.SWGridLayout;
+import kwing.swing.SWLabel;
+import kwing.swing.SWPanel;
+import kwing.swing.SWRadioButton;
+import kwing.swing.SWTextField;
+import kwing.swing.SWTimer;
 
 /**
  * Swingバージョンの部品を生成する工場
@@ -12,7 +34,6 @@ import kwing.swing.*;
  * @author Takuma Torii
  * @author Shiro TAKATA
  * 
- * @version 3.0, 2012/02/16
  */
 public class SWWidgetFactory implements WidgetFactory {
 

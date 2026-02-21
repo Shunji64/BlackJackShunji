@@ -11,7 +11,6 @@ import kwing.TextField;
  * @author Hiroki Tanaka
  * @author Shinji Saito
  * 
- * @version 2.0, 2007/12/05
  */
 public class SWTextField extends TextField {
 
